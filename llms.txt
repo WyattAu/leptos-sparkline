@@ -1,10 +1,10 @@
 # leptos-sparkline
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Leptos component (see repo). Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [leptos-sparkline](https://docs.rs/leptos-sparkline): v?, 
+- [leptos-sparkline](https://docs.rs/leptos-sparkline): v0.1.1, Leptos component (see repo)
 
 ## Docs
 
